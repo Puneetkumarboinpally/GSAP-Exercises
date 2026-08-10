@@ -1,9 +1,11 @@
+import { ScrollTrigger } from "gsap/ScrollTrigger";
 import "./style.css";
 import { gsap } from "gsap";
 
 const counter = document.querySelector(".loader-count h2");
 
 const tl = gsap.timeline({ paused: true });
+gsap.registerPlugin(ScrollTrigger);
 
 const obj = { value: 0 };
 
@@ -34,6 +36,10 @@ gsap.set(".heading h1", {
 gsap.set(".heading p", {
   yPercent: -100,
   opacity: 0,
+});
+
+gsap.set(".scroll-container", {
+  scale: 0.5,
 });
 
 tl.to(".loader", {
@@ -69,4 +75,20 @@ tl.to(".loader", {
       ease: "power3.out",
     },
     "-=0.4",
-  );
+  )
+  .to(".words-track", {
+    xPercent: -50,
+    duration: 15,
+    ease: "none",
+    repeat: -1,
+  })
+  .to(".scroll-container", {
+    scale: 1,
+    duration: 1.2,
+    ease: "power3.out",
+    scrollTrigger: {
+      trigger: ".scroll-container img",
+      start: "top top",
+      end: "bottom top",
+    },
+  });

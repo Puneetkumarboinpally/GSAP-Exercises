@@ -4,6 +4,9 @@
   margin: 0;
   box-sizing: border-box;
 }
+body {
+  background-color: whitesmoke;
+}
 
 .loader {
   height: 100dvh;
@@ -57,4 +60,42 @@
   width: 500px;
   font-family: "Lato", sans-serif;
   font-size: 1.2rem;
+}
+.words-marquee-section {
+  width: 100%;
+  padding: 1.5rem;
+  overflow: hidden;
+  background-color: white;
+}
+.words-track {
+  display: flex;
+  width: max-content;
+  white-space: nowrap;
+}
+.words-track span {
+  display: inline-block;
+  font-family: "Sekuya", system-ui;
+  margin: 0px 3px;
+  padding-right: 1rem;
+}
+.scroll-section {
+  height: 100dvh;
+  width: 100%;
+  overflow: hidden;
+}
+.scroll-container {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+.scroll-container img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+.third-section {
+  height: 100dvh;
+  width: 100%;
+  margin-top: 2rem;
+  overflow: hidden;
 }
