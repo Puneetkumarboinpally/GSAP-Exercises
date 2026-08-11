@@ -78,7 +78,7 @@ tl.to(".loader", {
   )
   .to(".words-track", {
     xPercent: -50,
-    duration: 15,
+    duration: 8,
     ease: "none",
     repeat: -1,
   })

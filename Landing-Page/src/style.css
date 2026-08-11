@@ -33,13 +33,11 @@ body {
   width: 100%;
   position: relative;
   overflow: hidden;
-  background-color: blueviolet;
 }
 .hero-section img {
   height: 100%;
   width: 100%;
   object-fit: cover;
-  filter: saturate(2);
 }
 .heading {
   position: absolute;
@@ -52,10 +50,10 @@ body {
   font-size: 2.8rem;
   letter-spacing: 0.3rem;
   transform-origin: center;
-  color: white;
+  color: rgb(45, 71, 221);
 }
 .heading p {
-  color: white;
+  color: rgb(45, 71, 221);
   margin: 2.5rem 1rem;
   width: 500px;
   font-family: "Lato", sans-serif;
@@ -69,13 +67,13 @@ body {
 }
 .words-track {
   display: flex;
-  width: max-content;
-  white-space: nowrap;
+  justify-content: center;
+  text-wrap: nowrap;
 }
 .words-track span {
   display: inline-block;
-  font-family: "Sekuya", system-ui;
-  margin: 0px 3px;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 2rem;
   padding-right: 1rem;
 }
 .scroll-section {
